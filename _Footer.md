@@ -1,1 +1,1 @@
-Hotel Java 필수 기능 UseCase
+Hotel Java 필수 기능 Use Case
