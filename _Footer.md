@@ -1,1 +1,1 @@
-Hotel Java 필수 Use Case
+Hello! Hotel Java
